@@ -1,0 +1,14 @@
+[package]
+org = "hasintha"
+name = "hragent"
+version = "0.1.0"
+distribution = "2201.13.3"
+title = "HRAgent"
+
+[build-options]
+sticky = true
+observabilityIncluded = true
+[[dependency]]
+org = "ballerinax"
+name = "googleapis.drive"
+version = "3.4.0"
